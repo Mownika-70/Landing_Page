@@ -1,0 +1,95 @@
+.i-phone-17-1,
+.i-phone-17-1 * {
+  box-sizing: border-box;
+}
+.i-phone-17-1 {
+  background: #ffffff;
+  height: 874px;
+  position: relative;
+  overflow: hidden;
+}
+.rectangle-1 {
+  background: #4a4747;
+  width: 365.3px;
+  height: 408.77px;
+  position: absolute;
+  left: 113.77px;
+  top: -96.32px;
+  transform-origin: 0 0;
+  transform: rotate(58.325deg) scale(1, 1);
+}
+.rectangle-2 {
+  background: #4a4747;
+  width: 365.3px;
+  height: 408.77px;
+  position: absolute;
+  left: 615.02px;
+  top: 839.34px;
+  transform-origin: 0 0;
+  transform: rotate(148.306deg) scale(1, 1);
+}
+.arcticons-openai-chatgpt {
+  width: 97px;
+  height: 97px;
+  position: absolute;
+  left: 272px;
+  top: 38px;
+  overflow: visible;
+  aspect-ratio: 1;
+}
+.arcticons-openai-chatgpt2 {
+  width: 48px;
+  height: 48px;
+  position: absolute;
+  left: 279px;
+  top: 357px;
+  overflow: visible;
+  aspect-ratio: 1;
+}
+.arcticons-openai-chatgpt3 {
+  width: 97px;
+  height: 97px;
+  position: absolute;
+  left: 18px;
+  top: 748px;
+  overflow: visible;
+  aspect-ratio: 1;
+}
+.chat-gpt {
+  color: #000000;
+  text-align: center;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+  position: absolute;
+  left: 130px;
+  top: 366px;
+}
+.hello-i-am-your-chat-gpt-ai-assistant-really-happy-to-see-you-let-s-meet-my-friend-gemini-ai {
+  color: #000000;
+  text-align: center;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  position: absolute;
+  left: 53px;
+  top: 418px;
+}
+.rectangle-3 {
+  background: #4a4747;
+  width: 139px;
+  height: 35px;
+  position: absolute;
+  left: 133px;
+  top: 492px;
+}
+.click-me {
+  color: #ffffff;
+  text-align: center;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  position: absolute;
+  left: 171px;
+  top: 501px;
+}
